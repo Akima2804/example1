@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task7.css">
+    <style>
+        *{
+    margin:0;
+}
+.introPage{
+    background-color: rgba(0, 0, 0, 0.808);
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    height: 10%;
+    width: 100%;
+    display: flex;
+}
+.head1{
+    padding-left: 200px;
+    
+}
+a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+main{
+    height: 90%;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 40%;
+    padding-left: 100px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+}
+.phoneNo{
+    font-weight: 10px;
+    font-size: 30px;
+    color: blue;
+    text-decoration: underline;
+}
+.right{
+    height: 100%;
+    width: 50%;
+}
+.container{
+    height: 60%;
+    width: 90%;
+    background-color: black;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 30px;
+    /* justify-content: space-around; */
+}
+.con1{
+    display: flex;
+        gap: 30px;
+        margin-bottom: 30px;
+
+}
+input{
+    border-bottom: 1px solid grey;
+    border-top: none;
+    background-color: black;
+    border-left: none;
+    border-right: none;
+}
+    </style>
+</head>
+<body>
+    <div class="introPage">
+    <header>
+        <div class="head1">
+        <h1>ideenTech</h1></div>
+        <div class="head2">
+        <a href="" style="padding-left: 300px;">About Us</a>
+        <a href="">Services</a>
+        <a href="">Portfolio</a>
+        <a href="">Insights</a>
+        <a href="">Career</a>
+        <a href="" style="color: blue";>Contact</a>
+        <button><h3 style="padding-left: 20px;">Start Project</h3></button>
+        </div>
+    </header>
+    <main>
+        <div class="left">
+            <h4>Contact Us</h4>
+            <h1>Let's make your brand brilliant</h1>
+            <p>If you would like to work with us or just want to get in touch, we'd love to hear from you! </p>
+            <div><h3>Location</h3><h4>Ernakulam, Kerala, India</h4>
+                <h3>Email</h3><h4>info@ideenkreisetech.com</h4>
+            </div>
+            <div class="phoneNo">+91 99619 42022</div>
+        </div>
+        <div class="right">
+            <div class="container">
+                <div class="con1">
+                <label for="">Full name <br> <input type="text" required></label>
+                <label for="">Email <br><input type="email" required></label></div>
+                <label for="">Mobile Number<br><input type="number" required></label>
+                <label for="">Your Requirement<br><input type="text" required></label>
+                <button>send</button>
+            </div>
+        </div>
+    </main>
+    </div>
+</body>
+</html>
